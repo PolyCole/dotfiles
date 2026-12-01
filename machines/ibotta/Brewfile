@@ -9,7 +9,7 @@ tap "hashicorp/tap"
 tap "heroku/brew"
 tap "homebrew/bundle"
 tap "homebrew/cask-versions"
-tap "ibotta/private", "git@github.com:Ibotta/homebrew-private.git"
+tap "ibotta/private", "git@github.com:Ibotta/homebrew-private.git", trusted: true
 tap "ibotta/public"
 tap "romkatv/powerlevel10k"
 tap "skyscanner/tools"
@@ -17,56 +17,48 @@ tap "trufflesecurity/trufflehog"
 tap "versent/taps"
 # Run your GitHub Actions locally
 brew "act"
-# Library for manipulating PNG images
-brew "libpng"
-# New file format for still image compression
-brew "jpeg-xl"
 # Codec library for encoding and decoding AV1 video streams
 brew "aom"
 # Get stuff done with container-native workflows for Kubernetes
 brew "argo"
-# Tool for generating GNU Standards-compliant Makefiles
-brew "automake"
-# GNU File, Shell, and Text utilities
-brew "coreutils"
-# YAML Parser
-brew "libyaml"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@3", link: true
 # Extendable version manager with support for Ruby, Node.js, Erlang & more
 brew "asdf"
 # Code searching, linting, rewriting
 brew "ast-grep"
-# Interpreted, interactive, object-oriented programming language
-brew "python@3.11"
+# Tool for generating GNU Standards-compliant Makefiles
+brew "automake"
 # Official Amazon AWS command-line interface
 brew "awscli"
-# Interpreted, interactive, object-oriented programming language
-brew "python@3.12"
+# YAML Parser
+brew "libyaml"
 # Official Amazon AWS command-line interface
 brew "awscli@1"
-# C library implementing the SSH2 protocol
-brew "libssh2"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # Open-source, cross-platform JavaScript runtime environment
 brew "node"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3", link: true
 # Package manager for the web
 brew "bower"
+# Library for manipulating PNG images
+brew "libpng"
 # Core application library for C
 brew "glib"
 # Statistics utility to count lines of code
 brew "cloc"
 # Container runtimes on MacOS (and Linux) with minimal setup
 brew "colima"
-# Open source suite of directory software
-brew "openldap"
+# GNU File, Shell, and Text utilities
+brew "coreutils"
+# C library implementing the SSH2 protocol
+brew "libssh2"
 # Get a file from an HTTP, HTTPS or FTP server
 brew "curl"
 # Good-lookin' diffs with diff-highlight and more
 brew "diff-so-fancy"
 # Pack, ship and run any application as a lightweight container
-brew "docker"
+brew "docker", link: false
 # Isolated development environments using Docker
 brew "docker-compose"
 # Platform keystore credential helper for Docker
@@ -77,6 +69,8 @@ brew "fd"
 brew "gemini-cli"
 # GitHub command-line tool
 brew "gh"
+# OpenType text shaping engine
+brew "harfbuzz"
 # Library for JPEG-2000 image manipulation
 brew "openjpeg"
 # Interpreter for PostScript and PDF
@@ -93,10 +87,10 @@ brew "gnupg"
 brew "go"
 # Fast linters runner for Go
 brew "golangci-lint"
+# Package compiler and linker metadata toolkit
+brew "pkgconf", link: false
 # GNU Ubiquitous Intelligent Language for Extensions
 brew "guile"
-# OpenType text shaping engine
-brew "harfbuzz"
 # Improved top (interactive process viewer)
 brew "htop"
 # ISO/IEC 23008-12:2017 HEIF file format decoder and encoder
@@ -104,7 +98,9 @@ brew "libheif"
 # Tools and libraries to manipulate images in select formats
 brew "imagemagick"
 # Image manipulation library
-brew "jpeg", link: true
+brew "jpeg"
+# New file format for still image compression
+brew "jpeg-xl"
 # Lightweight and flexible command-line JSON processor
 brew "jq"
 # Development kit for the Java programming language
@@ -127,8 +123,8 @@ brew "libpq"
 brew "minikube"
 # Polyglot runtime manager (asdf rust clone)
 brew "mise"
-# General-purpose lossless data-compression library
-brew "zlib"
+# Protocol buffers (Google's data interchange format)
+brew "protobuf"
 # Open source relational database management system
 brew "mysql"
 # HTTP/2 C Library
@@ -137,20 +133,24 @@ brew "nghttp2"
 brew "nvm"
 # AI coding agent, built for the terminal
 brew "opencode"
+# Open source suite of directory software
+brew "openldap"
 # Fast, disk space efficient package manager
 brew "pnpm"
 # Python package management tool
 brew "poetry"
 # Framework for managing multi-language pre-commit hooks
 brew "pre-commit"
-# Protocol buffers (Google's data interchange format)
-brew "protobuf"
 # Python version management
 brew "pyenv"
 # Python library for cross platform timezone
 brew "python-pytz"
 # Interpreted, interactive, object-oriented programming language
 brew "python@3.10"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.11"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.12"
 # Interpreted, interactive, object-oriented programming language
 brew "python@3.9"
 # Install various Ruby versions and implementations
@@ -179,11 +179,14 @@ brew "watch"
 brew "yarn"
 # Process YAML, JSON, XML, CSV and properties documents from the CLI
 brew "yq"
+# General-purpose lossless data-compression library
+brew "zlib"
 # Code intelligence tool that builds semantic knowledge graphs from source code
 brew "aovestdipaperino/tap/tokensave", trusted: true
-cask "ibotta/private/gh-depmerge"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
+# API monitoring and integration testing platform
+cask "ibotta/private/harbormaster"
 cask "wkhtmltopdf"
 vscode "42crunch.vscode-openapi"
 vscode "bierner.markdown-mermaid"
