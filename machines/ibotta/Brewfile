@@ -183,8 +183,12 @@ brew "yq"
 brew "zlib"
 # Code intelligence tool that builds semantic knowledge graphs from source code
 brew "aovestdipaperino/tap/tokensave", trusted: true
+# Interactive CLI to triage, approve, and merge dependabot/renovate PRs
+cask "ibotta/private/gh-depmerge"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
+# API monitoring and integration testing platform
+cask "ibotta/private/harbormaster"
 cask "wkhtmltopdf"
 vscode "42crunch.vscode-openapi"
 vscode "bierner.markdown-mermaid"
