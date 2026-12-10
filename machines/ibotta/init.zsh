@@ -57,6 +57,11 @@ export PY_REPO_LOGIN=$(keychain-environment-variable PY_REPO_LOGIN)
 export MVN_REPO_LOGIN=$(keychain-environment-variable PRIVATE_PACKAGE_REPO_LOGIN)
 export GEMINI_API_KEY=$(keychain-environment-variable GEMINI_API_KEY)
 
+# uv reads credentials for an index named "artifactory" (ibdolphin pypi-private) from these.
+# Password is the JFrog identity Reference Token; store it with: zshenv-var UV_INDEX_ARTIFACTORY_PASSWORD
+export UV_INDEX_ARTIFACTORY_USERNAME=cole.polyak
+export UV_INDEX_ARTIFACTORY_PASSWORD=$(keychain-environment-variable UV_INDEX_ARTIFACTORY_PASSWORD 2>/dev/null)
+
 # ---------------------------------------------------------------------------
 # Miscellaneous
 # ---------------------------------------------------------------------------
